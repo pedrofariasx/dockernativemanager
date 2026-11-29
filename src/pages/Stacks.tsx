@@ -323,8 +323,8 @@ const Stacks = () => {
         name,
         status: data.status,
         services: 0, // Unknown until deployed
-        created: Date.now() / 1000,
-        updated: Date.now() / 1000,
+        created: 0,
+        updated: 0,
         stack_type: "Compose",
         isDeploying: true,
       };

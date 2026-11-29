@@ -7,7 +7,8 @@
   "rules": {
     "no-explicit-any": "warn",
     "no-unused-vars": "off",
-    "only-export-components": ["warn", { "allowConstantExport": true }]
+    "only-export-components": ["warn", { "allowConstantExport": true }],
+    "react/set-state-in-effect": "warn"
   },
   "ignorePatterns": ["dist", "src-tauri", "public/monaco"],
   "env": {
