@@ -1,3 +1,10 @@
+# [1.19.0-beta.2](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.1...v1.19.0-beta.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* **ci:** pin Oxlint to compatible version ([11c1569](https://github.com/pedrofariasx/dockernativemanager/commit/11c1569437fbec9632bc65892ac329abbcd979b4))
+
 # [1.19.0-beta.1](https://github.com/pedrofariasx/dockernativemanager/compare/v1.18.1...v1.19.0-beta.1) (2026-11-24)
 
 
