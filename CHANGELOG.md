@@ -1,3 +1,10 @@
+# [1.19.0-beta.3](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.2...v1.19.0-beta.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** align pnpm 12 package manager ([7722925](https://github.com/pedrofariasx/dockernativemanager/commit/7722925cec48f8e52adce7fa1debf4035be75aeb))
+
 # [1.19.0-beta.2](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.1...v1.19.0-beta.2) (2026-11-29)
 
 
