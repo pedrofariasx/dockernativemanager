@@ -323,8 +323,8 @@ const Stacks = () => {
         name,
         status: data.status,
         services: 0, // Unknown until deployed
-        created: Date.now() / 1000,
-        updated: Date.now() / 1000,
+        created: data.startedAt,
+        updated: data.startedAt,
         stack_type: "Compose",
         isDeploying: true,
       };
@@ -546,7 +546,7 @@ const Stacks = () => {
   useEffect(() => {
     if (showLogsSheet && logsStack) {
       const isInitial = stackLogs === "Loading logs..." || stackLogs === "";
-      fetchLogs(logsStack.name, !isInitial);
+      queueMicrotask(() => fetchLogs(logsStack.name, !isInitial));
     }
   }, [showLogsSheet, logsStack, logsRefreshKey, fetchLogs]);
 

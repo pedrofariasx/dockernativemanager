@@ -191,9 +191,9 @@ const Sidebar = () => {
   };
 
   useEffect(() => {
-    if (appVersion) {
-      checkForUpdates(true, true);
-    }
+    queueMicrotask(() => {
+      if (appVersion) checkForUpdates(true, true);
+    });
   }, [appVersion]);
 
   const fetchContributors = async () => {
@@ -212,10 +212,12 @@ const Sidebar = () => {
   };
 
   useEffect(() => {
-    if (showAboutDialog) {
-      if (contributors.length === 0) fetchContributors();
-      checkForUpdates(true, false);
-    }
+    queueMicrotask(() => {
+      if (showAboutDialog) {
+        if (contributors.length === 0) fetchContributors();
+        checkForUpdates(true, false);
+      }
+    });
   }, [showAboutDialog]);
 
   const fetchContexts = async () => {
@@ -231,13 +233,15 @@ const Sidebar = () => {
   };
 
   useEffect(() => {
-    fetchContexts();
-    // Fetch SSH keys when cluster settings dialog opens
-    if (showClusterSettings) {
-      listSshKeys()
-        .then(setSshKeys)
-        .catch(() => setSshKeys([]));
-    }
+    queueMicrotask(() => {
+      fetchContexts();
+      // Fetch SSH keys when cluster settings dialog opens
+      if (showClusterSettings) {
+        listSshKeys()
+          .then(setSshKeys)
+          .catch(() => setSshKeys([]));
+      }
+    });
   }, [showClusterSettings]);
 
   const handleSwitchContext = async (name: string) => {
