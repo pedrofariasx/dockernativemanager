@@ -1,3 +1,10 @@
+# [1.19.0-beta.4](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.3...v1.19.0-beta.4) (2026-12-01)
+
+
+### Bug Fixes
+
+* resolve lint and dependency compatibility failures ([e33ad70](https://github.com/pedrofariasx/dockernativemanager/commit/e33ad704426bfbb647f028005062ff3f02b8b6d8))
+
 # [1.19.0-beta.3](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.2...v1.19.0-beta.3) (2026-12-01)
 
 
