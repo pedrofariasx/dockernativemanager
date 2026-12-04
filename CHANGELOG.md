@@ -1,3 +1,12 @@
+## [1.19.1-beta.1](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0...v1.19.1-beta.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** align pnpm 12 package manager ([7722925](https://github.com/pedrofariasx/dockernativemanager/commit/7722925cec48f8e52adce7fa1debf4035be75aeb))
+* **ci:** pin Oxlint to compatible version ([11c1569](https://github.com/pedrofariasx/dockernativemanager/commit/11c1569437fbec9632bc65892ac329abbcd979b4))
+* resolve lint and dependency compatibility failures ([e33ad70](https://github.com/pedrofariasx/dockernativemanager/commit/e33ad704426bfbb647f028005062ff3f02b8b6d8))
+
 # [1.19.0-beta.4](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.3...v1.19.0-beta.4) (2026-12-01)
 # [1.19.0](https://github.com/pedrofariasx/dockernativemanager/compare/v1.18.1...v1.19.0) (2026-11-24)
 
