@@ -1,0 +1,80 @@
+Package: docker-native-manager
+Architecture: amd64
+Version: 1.19.0-beta.2
+Priority: optional
+Maintainer: Pedro Farias
+Installed-Size: 24906
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/Docker.Native.Manager_1.19.0-beta.2_amd64.deb
+Size: 9880692
+MD5sum: b8e17180b7273be27dc5b9c05d76b280
+SHA1: 2e558f685bc60869239f09691f3e79db44ff3f58
+SHA256: 531445f9b2a149c262e6fa603af0631f9c152dda2a245e96efce52f4cacec640
+SHA512: 9332d9cd166afcf07f6725ca738f8011c911aa722eb8dcc52295cb829caae4d24c1dcf65353f25afd3e2c34245bb7f38c95c009850a99a694f1fb05b3a882392
+Description: A powerful, native, and cross-platform GUI for managing Docker environments, containers, and stacks.
+ (none)
+
+Package: docker-native-manager
+Architecture: amd64
+Version: 1.19.0-beta.3
+Priority: optional
+Maintainer: Pedro Farias
+Installed-Size: 24906
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/Docker.Native.Manager_1.19.0-beta.3_amd64.deb
+Size: 9881018
+MD5sum: 35e6a8e3a41642cd0be25a4f73a294fe
+SHA1: 46e5c84b17d3300a6cc1997561b842fbcf96ee2f
+SHA256: bccf0d547a748ae090470059f486e4fd9562a3b1f268b4ab8e43c89ffe1308a1
+SHA512: 876679953f99c06bb1a300b45cb2239c681818f3194133d22625b8a2daf68dfe1d97824c62f0a95f022a96db64738244d8520bb47424d1c3c459e30f9257651b
+Description: A powerful, native, and cross-platform GUI for managing Docker environments, containers, and stacks.
+ (none)
+
+Package: docker-native-manager
+Architecture: amd64
+Version: 1.19.0-beta.4
+Priority: optional
+Maintainer: Pedro Farias
+Installed-Size: 24905
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/Docker.Native.Manager_1.19.0-beta.4_amd64.deb
+Size: 9880766
+MD5sum: 200532a74605dc767b3b8e2d11987aab
+SHA1: bdedbe56ba806852968255b1c59f37f6e65252ca
+SHA256: 6905293177b59fa9d62168aab9e44989751acf60a4a08254f3fe18ff2cd9aae8
+SHA512: 8f9e397af143f5cfa57438e3c0e5d4a4bbb9bc5f926bded5145f969d1bd4a7636f1ef60ac45e7114690145e13fb2fd3b0cfd18e43cf276499cb0466727e0ee57
+Description: A powerful, native, and cross-platform GUI for managing Docker environments, containers, and stacks.
+ (none)
+
+Package: docker-native-manager
+Architecture: amd64
+Version: 1.19.1-beta.1
+Priority: optional
+Maintainer: Pedro Farias
+Installed-Size: 25566
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/Docker.Native.Manager_1.19.1-beta.1_amd64.deb
+Size: 10096958
+MD5sum: 8858623eb94efcdb1872ba07563361c8
+SHA1: eb903fef18328dc201a695967f258c42cb80b300
+SHA256: e913832f49f6027a1ff236f5cafa1a203ea23ebc5d2e10bce6dd174ef7ad8cec
+SHA512: b2b047543e4f2052ec2b0160dbee9a38e16cfa2d0dce9385d2a186962781e954879001513a7678c593f4edcd9ff621e963405b45f7e9a0a5a1d8186da8b2d6db
+Description: A powerful, native, and cross-platform GUI for managing Docker environments, containers, and stacks.
+ (none)
+
+Package: docker-native-manager
+Architecture: amd64
+Version: 1.19.1
+Priority: optional
+Maintainer: Pedro Farias
+Installed-Size: 25568
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Filename: pool/Docker.Native.Manager_1.19.1_amd64.deb
+Size: 10097126
+MD5sum: 260804b8f0b140c9acdf7d77ccffd977
+SHA1: a44905a7a5674f99001dc447f0dad2a46c996bd1
+SHA256: c219641f77156518f3ad9e028fb13b000d8afe4ebb4f668e43370ce839542127
+SHA512: a88055e0118e6fede24eb0ea3560b667b7ba251d8ddd33d05690ec43ba188223de0c370870c249e03f4335dfff0b77e4b8f0a4f64c08e62624b48868f84596b4
+Description: A powerful, native, and cross-platform GUI for managing Docker environments, containers, and stacks.
+ (none)
+

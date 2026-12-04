@@ -1,0 +1,43 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Fri, 04 Dec 2026 16:56:31 +0000
+Description: Docker Native Manager APT repository
+Label: Docker Native Manager
+Origin: Docker Native Manager
+Suite: stable
+MD5Sum:
+ fe9b645f35c85d05d969fdb0090a145d              216 Release
+ ff6b2f8ea9c471ce6eeeafbfb2105758             3373 main/binary-amd64/Packages
+ 673b09e8345cd07cd540c812664c8199             1247 main/binary-amd64/Packages.gz
+SHA1:
+ e2bc3913eb00c08d2ba3af972baa824ac279eddd              216 Release
+ fa7a00bfa42942458a67b897a76d3fa98d168d5b             3373 main/binary-amd64/Packages
+ f90db4d94b623d68a70417decaf2538930a40d56             1247 main/binary-amd64/Packages.gz
+SHA256:
+ 7cd5e372d21de83294f9b8f6445e4749930343d306872557c9edae7c103992c2              216 Release
+ 795c5fda6ab5084da84fc41ebb940b7bc3c47737e199e1d55319e484334d4ef5             3373 main/binary-amd64/Packages
+ 5727cafeafe3b5cbd740c132613912aafdf2fa556516e7123701e53aa6660702             1247 main/binary-amd64/Packages.gz
+SHA512:
+ b84ab2048892ee36dae22ec957d790f57c45443640dde74c1580acdcf3a7ac55234f030e66efec2b414e0852b87b678ae27d0726ce0a8e11c3c57dbf8b44f1a3              216 Release
+ ab4d34a1fa4ba4f79c72f77b1bde4e9ec963e147bef78b151d48c748b313d4986c37e33c69068a512b588cdee6840b3d4c457be5ea75f8c22e8b7c574bdf3752             3373 main/binary-amd64/Packages
+ 35c92d089aa18dfd76099ad08aaf3b6deb20a34cce0e2401d1bdd6944f9f317f075a7974d6cde885a0679ee0c893a773d7d79349f2e4fd1d8267c7b95cfa4bf5             1247 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEiLUxLk4m2jesPwIYSZE8jWArScwFAmsS8L8ACgkQSZE8jWAr
+Scxffw/+KvlKWUm9QESucENE5uWSY2wDc4uV3B7BZkNAW9F6dQTIDNqus+i4/OfY
+wo/RTlvIL3eEOAL06Vf2fqNK1sR28YIemuJTIDiVBMharPBbLuvm+m4aDyDK1A30
+uA7HwdJkw+A3EO4rO7XVvUURg2L61eMwI7o5gUYdKMgPsumWYWRaZ0DMe/dPZoSE
+Ayx9uKmxM6yMN1UlrsyimjiVI91vT610+pnpsW76BVQ44INSxeCJU6ckAxd+a137
+5zkVHUzOl1viL9HwPaBpV8d5Q5S6YErlT1wVNh/dwgiHR5qhQRc+zvYxuVWnXe5R
+g8OGzhHux31Gjlj9P3qhbDen4ZZwB65sq6gn45MPKAQKQhoRLz4l+2ARYKSyg5uT
+Aj8qQSv+kMSrHiO16yEVFd+uaOD9vQ85AzNrLQOIlURu9Z/VEyBLS2sz2GKuNeS3
+I2njTdXEI+HUk9NPcnz0rGxS7Rd0wYF87CU84WqhgWWim0i1AaAWnWFFAUfwmcl9
+wCZ8hkccrTbmJwCGRnaNFtFniwtunZtBojuueDTEllpMxTxqQQhfMMuzttWUzeK2
+vRjiX4ULN0AK1qHNgbnr6CuXJvPSEUDcpREvlyXSthgA0/XGztK90TRogSKRAOFE
+3G7M36taBvKtyede+VYxPSJc2EBX/MhMlhuw43zYiF6n18gg+24=
+=ldOQ
+-----END PGP SIGNATURE-----
