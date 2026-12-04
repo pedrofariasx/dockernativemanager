@@ -116,7 +116,8 @@ pub async fn start_container(id: String) -> Result<(), String> {
     docker
         .start_container(&id, None::<StartContainerOptions>)
         .await
-        .map_err(|e| e.to_string())
+        .map_err(|e| e.to_string())?;
+    Ok(())
 }
 
 #[tauri::command]
@@ -125,7 +126,8 @@ pub async fn stop_container(id: String) -> Result<(), String> {
     docker
         .stop_container(&id, None::<StopContainerOptions>)
         .await
-        .map_err(|e| e.to_string())
+        .map_err(|e| e.to_string())?;
+    Ok(())
 }
 
 #[tauri::command]
