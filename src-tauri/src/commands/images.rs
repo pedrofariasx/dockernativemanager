@@ -146,6 +146,9 @@ pub async fn prune_images() -> Result<String, String> {
 #[tauri::command]
 pub async fn inspect_image(id: String) -> Result<String, String> {
     let docker = get_docker().await?;
-    let inspect = docker.inspect_image(&id).await.map_err(|e| e.to_string())?;
+    let inspect = docker
+        .inspect_image(&id, None)
+        .await
+        .map_err(|e| e.to_string())?;
     serde_json::to_string_pretty(&inspect).map_err(|e| e.to_string())
 }
