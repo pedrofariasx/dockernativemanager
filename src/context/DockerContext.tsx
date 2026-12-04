@@ -83,7 +83,7 @@ interface DockerContextType {
   refreshSystemInfo: () => Promise<void>;
   pullingImages: Record<string, { status: string; progress: number | null }>;
   pullImageBackground: (imageName: string) => Promise<void>;
-  deployingStacks: Record<string, { status: string }>;
+  deployingStacks: Record<string, { status: string; startedAt: number }>;
   deployStackBackground: (
     name: string,
     composeContent: string,
@@ -109,7 +109,7 @@ export const DockerProvider: React.FC<{ children: React.ReactNode }> = ({ childr
   const [connectionError, setConnectionError] = useState<string | null>(null);
   const [serviceAction, setServiceAction] = useState<ServiceAction | null>(null);
   const [pullingImages, setPullingImages] = useState<Record<string, { status: string; progress: number | null }>>({});
-  const [deployingStacks, setDeployingStacks] = useState<Record<string, { status: string }>>({});
+  const [deployingStacks, setDeployingStacks] = useState<Record<string, { status: string; startedAt: number }>>({});
   const [loading, setLoading] = useState<Record<string, boolean>>({
     containers: true,
     stacks: true,
@@ -287,9 +287,10 @@ export const DockerProvider: React.FC<{ children: React.ReactNode }> = ({ childr
     async (name: string, composeContent: string, envContent: string | null, stackType: string = "Compose") => {
       if (deployingStacks[name]) return;
 
+      const startedAt = Date.now() / 1000;
       setDeployingStacks((prev) => ({
         ...prev,
-        [name]: { status: "Deploying..." },
+        [name]: { status: "Deploying...", startedAt },
       }));
 
       try {
@@ -349,7 +350,7 @@ export const DockerProvider: React.FC<{ children: React.ReactNode }> = ({ childr
 
   useEffect(() => {
     // Initial load
-    refreshAll();
+    queueMicrotask(() => refreshAll());
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []); // Only once on mount
 

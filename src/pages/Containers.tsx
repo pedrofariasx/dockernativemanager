@@ -199,7 +199,7 @@ const Containers = () => {
     if (selectedContainer && panelMode === "logs") {
       // If we're already loading or have content, fetch silently to avoid flickering settings
       const isInitial = logs === "Loading logs..." || logs === "";
-      fetchLogs(!isInitial);
+      queueMicrotask(() => fetchLogs(!isInitial));
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [fetchLogs, logsRefreshKey, selectedContainer, panelMode]);

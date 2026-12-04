@@ -1,8 +1,33 @@
+## [1.19.1-beta.1](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0...v1.19.1-beta.1) (2026-12-04)
+
+
+### Bug Fixes
+
+* **ci:** align pnpm 12 package manager ([7722925](https://github.com/pedrofariasx/dockernativemanager/commit/7722925cec48f8e52adce7fa1debf4035be75aeb))
+* **ci:** pin Oxlint to compatible version ([11c1569](https://github.com/pedrofariasx/dockernativemanager/commit/11c1569437fbec9632bc65892ac329abbcd979b4))
+* resolve lint and dependency compatibility failures ([e33ad70](https://github.com/pedrofariasx/dockernativemanager/commit/e33ad704426bfbb647f028005062ff3f02b8b6d8))
+
+# [1.19.0-beta.4](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.3...v1.19.0-beta.4) (2026-12-01)
 # [1.19.0](https://github.com/pedrofariasx/dockernativemanager/compare/v1.18.1...v1.19.0) (2026-11-24)
 
 
 ### Bug Fixes
 
+* resolve lint and dependency compatibility failures ([e33ad70](https://github.com/pedrofariasx/dockernativemanager/commit/e33ad704426bfbb647f028005062ff3f02b8b6d8))
+
+# [1.19.0-beta.3](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.2...v1.19.0-beta.3) (2026-12-01)
+
+
+### Bug Fixes
+
+* **ci:** align pnpm 12 package manager ([7722925](https://github.com/pedrofariasx/dockernativemanager/commit/7722925cec48f8e52adce7fa1debf4035be75aeb))
+
+# [1.19.0-beta.2](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0-beta.1...v1.19.0-beta.2) (2026-11-29)
+
+
+### Bug Fixes
+
+* **ci:** pin Oxlint to compatible version ([11c1569](https://github.com/pedrofariasx/dockernativemanager/commit/11c1569437fbec9632bc65892ac329abbcd979b4))
 * **deps:** restore pnpm 11.28.13 ([fe26b9a](https://github.com/pedrofariasx/dockernativemanager/commit/fe26b9a0d88e9d1615c71fb31ff42febb77501d5))
 * resolve oxlint async reassignment errors ([9f0adc7](https://github.com/pedrofariasx/dockernativemanager/commit/9f0adc743b94684f09f4d08cd6a16b8d28f964a7))
 * **ui:** melhorar contraste das checkboxes no hover ([d1b06e2](https://github.com/pedrofariasx/dockernativemanager/commit/d1b06e27ee559d375ce45f3ed9a2268f159232b7))
