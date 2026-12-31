@@ -1,3 +1,9 @@
+## [1.19.1-beta.2](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.1-beta.1...v1.19.1-beta.2) (2026-12-31)
+
+### Bug Fixes
+
+* fix lock file ([4778834](https://github.com/pedrofariasx/dockernativemanager/commit/4778834f897182e170ac247a2fb70f14345a4270))
+
 ## [1.19.1-beta.1](https://github.com/pedrofariasx/dockernativemanager/compare/v1.19.0...v1.19.1-beta.1) (2026-12-04)
 
 
