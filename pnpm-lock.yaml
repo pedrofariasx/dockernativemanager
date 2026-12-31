@@ -189,8 +189,8 @@ importers:
         specifier: ^5.3.1
         version: 5.3.1
       '@fontsource-variable/plus-jakarta-sans':
-        specifier: ^5.3.1
-        version: 5.3.1
+        specifier: ^6.0.1
+        version: 6.0.1
       '@monaco-editor/react':
         specifier: ^4.7.0
         version: 4.7.0(monaco-editor@0.55.1)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -534,8 +534,8 @@ packages:
   '@fontsource-variable/jetbrains-mono@5.3.1':
     resolution: {integrity: sha512-vMT6GZLekHGSS+WxmiIcIiA7rStudDPKVMNezDVonS/8cVB12vyF0bhGAHWWBJuTq4c8VYf36/N+eMLhlPsQBg==}
 
-  '@fontsource-variable/plus-jakarta-sans@5.3.1':
-    resolution: {integrity: sha512-gAU0yNCltN+rvUKNdc5KkVfI8fli4yNd9LFvxQd+EQ7qArbV9CmcfrrDQMZvKYQat6XDqpQSOVZr0OKOJopqEg==}
+  '@fontsource-variable/plus-jakarta-sans@6.0.1':
+    resolution: {integrity: sha512-aDylK8dyqBBlWfWOppGKFknDvS74qmDEck9b1GhefMFNfVz8pqGgmIsun+QIKKiUgmBu2cPc25jK88GtdiZ0uQ==}
 
   '@jridgewell/gen-mapping@0.3.13':
     resolution: {integrity: sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA==}
@@ -4244,7 +4244,7 @@ snapshots:
 
   '@fontsource-variable/jetbrains-mono@5.3.1': {}
 
-  '@fontsource-variable/plus-jakarta-sans@5.3.1': {}
+  '@fontsource-variable/plus-jakarta-sans@6.0.1': {}
 
   '@jridgewell/gen-mapping@0.3.13':
     dependencies:
