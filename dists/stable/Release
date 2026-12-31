@@ -1,0 +1,24 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Thu, 31 Dec 2026 12:00:12 +0000
+Description: Docker Native Manager APT repository
+Label: Docker Native Manager
+Origin: Docker Native Manager
+Suite: stable
+MD5Sum:
+ 71645c2cc9ac4768c155e0c1147d74ef              216 Release
+ 85bd7e09b2d84c1921eddac8adee249b             3362 main/binary-amd64/Packages
+ fa2b3897e45851c784e5f3e832de1c6a             1241 main/binary-amd64/Packages.gz
+SHA1:
+ 7e44a3ed8274f097c01c32eb5e74c3226a28ba55              216 Release
+ 5014b660140f9403e62e12a0ed7d052d0fe3b2d4             3362 main/binary-amd64/Packages
+ 73ce0db3d34994490169b48d9f973a88be84ac48             1241 main/binary-amd64/Packages.gz
+SHA256:
+ df4e9a057d6867886fb8a357f2c20928eb5aae4b9e9b48a3c0440bf6399875eb              216 Release
+ a42a4d388eed0f951735570f5addfa800cbce1cbc2b87dc8a3eeead333ed5626             3362 main/binary-amd64/Packages
+ 5b94be7dd1e4c49699bbc4b39cca27932fbfc0a49d88f9925db4d2c0ea2ac3ea             1241 main/binary-amd64/Packages.gz
+SHA512:
+ e4339f083bb26f72a57270c7a84b1ff646622e802eda03b98c9eb9e4affb7aac341d89f24c0c886fb55d3299c9dd4b88c4fe65d7a826efd2a6cef76371250b42              216 Release
+ 8775a3fc44a99c5ced7ba602e16b65d6f1227e4f4c50d8a74f3e0e4a6a04a279fa1ee86e07f69d52c2cb755661bd9c70d0ddaa21fe0b0172a8d2e7ec968b10c0             3362 main/binary-amd64/Packages
+ 64d7ec5e59e95ec0aa64f816b5a217000039a822527a315352d6157e8190e64858197c82b8d9c48059bb9570a1b6cff76d2040c748b5157811e203d3e609f58d             1241 main/binary-amd64/Packages.gz
